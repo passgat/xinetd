@@ -64,6 +64,8 @@
 #endif
 
 #ifndef HAVE_FCVT
+int strx_nprint ( char *buf, int len, const char *fmt, ... );
+
 int
 APPEND (FUNC_PREFIX, fcvt_r) (FLOAT_TYPE value, 
                               int ndigit, 
